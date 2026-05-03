@@ -1,0 +1,14 @@
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\bin\Debug\net10.0\Automata2.exe
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\bin\Debug\net10.0\Automata2.deps.json
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\bin\Debug\net10.0\Automata2.runtimeconfig.json
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\bin\Debug\net10.0\Automata2.dll
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\bin\Debug\net10.0\Automata2.pdb
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\obj\Debug\net10.0\Automata2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\obj\Debug\net10.0\Automata2.AssemblyInfoInputs.cache
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\obj\Debug\net10.0\Automata2.AssemblyInfo.cs
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\obj\Debug\net10.0\Automata2.csproj.CoreCompileInputs.cache
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\obj\Debug\net10.0\Automata2.dll
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\obj\Debug\net10.0\refint\Automata2.dll
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\obj\Debug\net10.0\Automata2.pdb
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\obj\Debug\net10.0\Automata2.genruntimeconfig.cache
+C:\Users\snowb\OneDrive\Escritorio\CETI_ING\6to\Automatas\Automata2\obj\Debug\net10.0\ref\Automata2.dll
